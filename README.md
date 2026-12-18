@@ -1,16 +1,16 @@
 # General Instructions for CSC322 Homework Assignments
 
-1. Once a student has been invited and accepted the invitation to the "UM-CSC322-Fall2026" GitHub organization, they have to create their own private repository within that organization.
-   1. [Navigate here](https://github.com/orgs/UM-CSC322-Fall2026/repositories) and click "New Repository"
-   2. Make sure the owner is "UM-CSC322-Fall2026" and name it `csc322-f26-<caneid>` (replacing &lt;caneid&gt; with your actual Cane ID, i.e. jxs3147).
+1. Once a student has been invited and accepted the invitation to the "UM-CSC322-Spring2027" GitHub organization, they have to create their own private repository within that organization.
+   1. [Navigate here](https://github.com/orgs/UM-CSC322-Spring2027/repositories) and click "New Repository"
+   2. Make sure the owner is "UM-CSC322-Spring2027" and name it `CSC322-Spring2027-<caneid>` (replacing &lt;caneid&gt; with your actual Cane ID, e.g., jxs3147).
 2. In your Linux or macOS environment, install the "gh" package for the GitHub command line tools.
    1. In Linux, you can do so as follows: `sudo apt install gh`
    2. In macOS, you can install [Homebrew](https://brew.sh/) and then install the "gh" package: `brew install gh`
 3. In your Linux/macOS environment, perform the following commands (only needs to be done one time):
    1. `gh auth login` (this authenticates you once)
-   2. `git clone https://github.com/UM-CSC322-Fall2026/csc322-f26-<caneid>` (this clones your new repository to your local environment -- ignore any warnings about it being empty)
-   3. `cd csc322-f26-<caneid>` (change into the new directory that was created).
-   4. `git remote add upstream https://github.com/UM-CSC322-Fall2026/CSC322-Assignments.git` (this links your private repository to our homework repository)
+   2. `git clone https://github.com/UM-CSC322-Spring2027/CSC322-Spring2027-<caneid>` (this clones your new repository to your local environment -- ignore any warnings about it being empty)
+   3. `cd CSC322-Spring2027-<caneid>` (change into the new directory that was created).
+   4. `git remote add upstream https://github.com/UM-CSC322-Spring2027/CSC322-Assignments.git` (this links your private repository to our homework repository)
 4. Every time new homework is released, you need to pull it into your repository as follows:
    1. `git pull upstream main` and then `git push origin`
    2. Now you can see any new homework folders, such as "hw1", "hw2" etc.
